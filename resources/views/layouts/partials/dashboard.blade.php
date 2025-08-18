@@ -45,7 +45,7 @@
 
     <script>
         // Custom scripts can be added here
-        document.addEventListener("livewire:load", function() {
+        document.addEventListener("DOMContentLoaded", function() {
             toastr.options = {
                 closeButton: true,
                 progressBar: true,
@@ -54,11 +54,11 @@
             };
             // Your custom JavaScript code here
             @if (session()->has('message'))
-                toastr['success']("{{ session('message') }}");
+                toastr.success("{{ session('message') }}");
             @endif
 
             @if (session()->has('error'))
-                toastr['error']("ada error");
+                toastr.error("{{ session('error') }}");
             @endif
         });
     </script>

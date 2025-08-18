@@ -29,11 +29,11 @@
                                         <form wire:submit.prevent="login" class="form-horizontal" method="POST"
                                             id="loginForm">
 
-                                            @if (session()->has('error'))
+                                            {{-- @if (session()->has('error'))
                                                 <div class="alert alert-danger">
                                                     {{ session('error') }}
                                                 </div>
-                                            @endif
+                                            @endif --}}
 
                                             <div class="form-group auth-form-group-custom mb-4">
                                                 <i class="ri-user-2-line auti-custom-input-icon"></i>
