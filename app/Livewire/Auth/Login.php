@@ -10,10 +10,11 @@ class Login extends Component
 
     public $username;
     public $password;
+    public $title = 'Login';
 
     protected $rules = [
-        'username' => 'required|string',
-        'password' => 'required|string|min:6',
+        'username' => ['required', 'string'],
+        'password' => ['required', 'string', 'min:6'],
     ];
 
     public function login()
@@ -26,6 +27,7 @@ class Login extends Component
             return redirect()->route('home');
         } else {
             session()->flash('error', 'Login gagal. Silakan periksa kredensial Anda.');
+            $this->reset(['username', 'password']);
         }
     }
 
