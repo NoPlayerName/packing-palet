@@ -9,7 +9,7 @@
 
                     <div class="page-title-right">
                         <ol class="breadcrumb m-0">
-                            <li class="breadcrumb-item"><a href="javascript: void(0);">Nazox</a></li>
+                            <li class="breadcrumb-item"><a href="javascript: void(0);">Packing palet</a></li>
                             <li class="breadcrumb-item active">Dashboard</li>
                         </ol>
                     </div>
@@ -28,7 +28,7 @@
                             <div class="card-body">
                                 <div class="media">
                                     <div class="media-body overflow-hidden">
-                                        <p class="text-truncate font-size-14 mb-2">Number of Sales</p>
+                                        <p class="text-truncate font-size-14 mb-2">Stock</p>
                                         <h4 class="mb-0">1452</h4>
                                     </div>
                                     <div class="text-primary">
@@ -51,11 +51,11 @@
                             <div class="card-body">
                                 <div class="media">
                                     <div class="media-body overflow-hidden">
-                                        <p class="text-truncate font-size-14 mb-2">Sales Revenue</p>
+                                        <p class="text-truncate font-size-14 mb-2">Palet</p>
                                         <h4 class="mb-0">$ 38452</h4>
                                     </div>
                                     <div class="text-primary">
-                                        <i class="ri-store-2-line font-size-24"></i>
+                                        <i class="ri-stack-line font-size-24"></i>
                                     </div>
                                 </div>
                             </div>
