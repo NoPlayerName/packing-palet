@@ -1,6 +1,6 @@
 <?php
 
-namespace App\Models\Sidebar;
+namespace App\Models\Menus;
 
 use Illuminate\Database\Eloquent\Model;
 
