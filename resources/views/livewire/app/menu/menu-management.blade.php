@@ -27,9 +27,13 @@
                                     <td>{{ $item->icon }}</td>
                                     <td>{{ $item->route_name }}</td>
                                     <td>
-                                        @foreach ($item->children as $child)
-                                            {{ $child->name }}
-                                        @endforeach
+                                        @if ($item->children->isEmpty())
+                                            N/A
+                                        @else
+                                            @foreach ($item->children as $child)
+                                                {{ $child->name }}
+                                            @endforeach
+                                        @endif
                                     </td>
                                 </tr>
                             @endforeach
