@@ -25,6 +25,9 @@
 
 <script src={{ asset('assets/js/pages/dashboard.init.js') }}></script>
 
+{{-- datatable init js --}}
+<script src={{ asset('assets/js/pages/datatables.init.js') }}></script>
+
 <script src={{ asset('assets/libs/toastr/build/toastr.min.js') }}></script>
 
 <script src={{ asset('assets/js/app.js') }}></script>

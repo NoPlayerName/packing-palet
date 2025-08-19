@@ -13,17 +13,10 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-        // User::factory(10)->create();
 
-        // User::factory()->create([
-        //     'name' => 'Test User',
-        //     'email' => 'test@example.com',
-        // ]);
-
-        User::create([
-            'name' => 'Admin User',
-            'username' => 'admin',
-            'password' => bcrypt('password'), // Use bcrypt for hashing
+        $this->call([
+            MenuSeeder::class,
+            UserSeeder::class,
         ]);
     }
 }

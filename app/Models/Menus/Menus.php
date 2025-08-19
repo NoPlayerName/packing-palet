@@ -2,6 +2,7 @@
 
 namespace App\Models\Menus;
 
+use App\Models\User;
 use Illuminate\Database\Eloquent\Model;
 
 class Menus extends Model
@@ -27,5 +28,10 @@ class Menus extends Model
     public function children()
     {
         return $this->hasMany(Menus::class, 'parent_id', 'id');
+    }
+
+    public function user()
+    {
+        return $this->belongsToMany(User::class, 'user_menu');
     }
 }

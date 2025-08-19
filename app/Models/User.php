@@ -4,9 +4,8 @@ namespace App\Models;
 
 // use Illuminate\Contracts\Auth\MustVerifyEmail;
 
-// use App\Models\Sidebar\Menus;
 
-use App\Models\User\UserMenus;
+use App\Models\Menus\Menus;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
@@ -52,6 +51,6 @@ class User extends Authenticatable
 
     public function menus()
     {
-        return $this->belongsToMany(UserMenus::class, 'user_id');
+        return $this->belongsToMany(Menus::class, 'user_menu', 'user_id', 'menu_id');
     }
 }
